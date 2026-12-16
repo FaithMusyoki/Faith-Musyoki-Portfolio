@@ -29,3 +29,7 @@ This is a static site. Upload the files at the repository root and Vercel will r
 - Selective bold emphasis was removed from the About paragraphs.
 - The opening paragraph keeps hierarchy through size and spacing, not bold text.
 - Mobile navigation now retains `Data Science · Analytics · Business Intelligence` beneath Faith Musyoki's name.
+
+## v2.4 refinement
+- All About description paragraphs now use the exact same font size, line-height, weight, and color on desktop and mobile.
+- The first paragraph no longer has separate intro styling.

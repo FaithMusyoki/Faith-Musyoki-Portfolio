@@ -179,3 +179,23 @@ html[data-theme="light"] .insight-card{background:rgba(255,255,255,.88)}
     padding:8px 10px;
   }
 }
+
+/* v2.4 — exact About description consistency */
+.about-hero .identity-text p,
+.about-hero .identity-text .identity-intro {
+  font-size: clamp(.96rem, 1.2vw, 1.04rem) !important;
+  line-height: 1.62 !important;
+  color: var(--muted) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+}
+
+@media(max-width:620px){
+  .about-hero .identity-text p,
+  .about-hero .identity-text .identity-intro {
+    font-size: .94rem !important;
+    line-height: 1.62 !important;
+    color: var(--muted) !important;
+    font-weight: 400 !important;
+  }
+}
