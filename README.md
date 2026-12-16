@@ -33,3 +33,9 @@ This is a static site. Upload the files at the repository root and Vercel will r
 ## v2.4 refinement
 - All About description paragraphs now use the exact same font size, line-height, weight, and color on desktop and mobile.
 - The first paragraph no longer has separate intro styling.
+
+
+## v2.5 refinements
+- Restored GitHub as a visible contact CTA.
+- Added a dedicated Contact button to the mobile header.
+- Mobile Contact sits beside the theme toggle without removing the name/subtitle identity block.
