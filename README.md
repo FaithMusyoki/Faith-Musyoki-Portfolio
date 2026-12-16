@@ -22,3 +22,10 @@ This is a static site. Upload the files at the repository root and Vercel will r
 - Home and brand links now return to `/` and clear section hashes.
 - Share the clean public URL: `https://faith-musyoki-portfolio.vercel.app/`
   rather than a URL ending in `#capabilities` or another section anchor.
+
+
+## v2.3 refinements
+- Landing/About section now uses one consistent sans-serif type treatment.
+- Selective bold emphasis was removed from the About paragraphs.
+- The opening paragraph keeps hierarchy through size and spacing, not bold text.
+- Mobile navigation now retains `Data Science · Analytics · Business Intelligence` beneath Faith Musyoki's name.
