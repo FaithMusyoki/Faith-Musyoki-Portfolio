@@ -1,31 +1,16 @@
-# Faith Musyoki Portfolio — v1
+# Faith Musyoki Portfolio — v2.1
 
-Static portfolio starter built for direct Netlify deployment.
+Interactive portfolio for **Data Science · Analytics · Business Intelligence**.
 
-## Included
-- Interactive homepage
-- Project filtering by capability
-- Data-art hero graphic and colored visual system
-- 5 Tier 1 case study pages
-- Professional analytics work section
-- Responsive mobile layout
-- No framework or build step required
+## This revision
+- Uses Faith's original portrait supplied for the portfolio
+- Makes the About section the opening identity experience
+- Removes the repeated name/title hero
+- Removes the “Turning data into…” tagline
+- Uses **ABOUT ME** as the blue/cyan accent
+- Opens immediately with: “I am Faith Musyoki…”
+- Retains dark mode as default with a persistent light-mode toggle
+- Retains the five Tier 1 case studies, professional work, filters and case-study pages
 
-## Deploy
-Drag the entire folder into Netlify, or connect it to a GitHub repository.
-
-## Files
-- `index.html`
-- `styles.css`
-- `script.js`
-- `work/*.html`
-- `assets/`
-
-## Next iteration
-Replace generated graphics with selected real project screenshots and expand each case study with:
-- business problem
-- process / architecture
-- analytical evidence
-- visuals
-- decisions enabled
-- links / repositories where public
+## Deployment
+This is a static site. Upload the files at the repository root and Vercel will redeploy automatically after the GitHub commit.
