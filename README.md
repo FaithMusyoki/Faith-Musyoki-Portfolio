@@ -14,3 +14,11 @@ Interactive portfolio for **Data Science · Analytics · Business Intelligence**
 
 ## Deployment
 This is a static site. Upload the files at the repository root and Vercel will redeploy automatically after the GitHub commit.
+
+
+## v2.2 refinements
+- Desktop portrait aligned higher with the About content.
+- Original portrait uses a tighter upward crop.
+- Home and brand links now return to `/` and clear section hashes.
+- Share the clean public URL: `https://faith-musyoki-portfolio.vercel.app/`
+  rather than a URL ending in `#capabilities` or another section anchor.
